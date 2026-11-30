@@ -449,7 +449,7 @@ Transform:
   m_GameObject: {fileID: 322910426}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.5, y: 1.35, z: 22}
+  m_LocalPosition: {x: 4.5, y: 1.4, z: 22}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -469,6 +469,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   speed: 5
+  gravity: -9.81
+  jumpHeight: 3
 --- !u!114 &322910429
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -954,7 +956,7 @@ Transform:
   m_GameObject: {fileID: 686604605}
   serializedVersion: 2
   m_LocalRotation: {x: 0.2534013, y: 0.000000029111526, z: -0.000000007625796, w: 0.9673613}
-  m_LocalPosition: {x: 4.5, y: 3.6, z: 18}
+  m_LocalPosition: {x: 4.5, y: 3.65, z: 18}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1724,7 +1726,7 @@ Transform:
   m_GameObject: {fileID: 1681874411}
   serializedVersion: 2
   m_LocalRotation: {x: 0.2534013, y: 0.000000028578922, z: -0.0000000055925806, w: 0.9673613}
-  m_LocalPosition: {x: 4.5, y: 3.6, z: 18}
+  m_LocalPosition: {x: 4.5, y: 3.65, z: 18}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
